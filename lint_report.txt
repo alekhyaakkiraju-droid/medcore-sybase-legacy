@@ -1,0 +1,11 @@
+Pattern coverage matrix:
+----------------------------------------
+  @@error                52  (min 1)  [OK]
+  @@identity              8  (min 1)  [OK]
+  @@sqlstatus             4  (min 1)  [OK]
+  SET ROWCOUNT            6  (min 1)  [OK]
+  RAISERROR              68  (min 1)  [OK]
+  text type               9  (min 1)  [OK]
+  CONVERT dates          15  (min 2)  [OK]
+
+Lint PASSED: no prohibited keywords; pattern coverage satisfied.
